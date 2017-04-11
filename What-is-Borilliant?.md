@@ -13,7 +13,7 @@ Give a more specific description about a course, such as engagement and difficul
 
 We built it with the framework Express from Node.js and MongoDB as our database. As for the design schema, we choose materialize design as our first choice.
 
-**What's next for waht_the_duck**
+**What's next for Borilliant**
 
 1) Adding more characteristics to a course such as the type of answer. It could be standard or non-standard.
 
